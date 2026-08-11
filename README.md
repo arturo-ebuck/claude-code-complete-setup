@@ -1,3 +1,5 @@
+
+
 # Claude Code Complete Setup
 
 A comprehensive, plug-and-play setup for Claude Code with all configurations, tools, MCP servers, and global memory system. This repository enables you to replicate an entire Claude Code installation on any Windows PC with WSL2/Ubuntu.
@@ -6,7 +8,7 @@ A comprehensive, plug-and-play setup for Claude Code with all configurations, to
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/claude-code-complete-setup.git
+git clone https://github.com/arturo-ebuck/claude-code-complete-setup.git
 cd claude-code-complete-setup
 
 # Run the automated setup
@@ -74,7 +76,7 @@ That's it! The setup script will handle everything automatically.
 
 1. **Clone this repository in WSL2 Ubuntu**:
    ```bash
-   git clone https://github.com/yourusername/claude-code-complete-setup.git
+   git clone https://github.com/arturo-ebuck/claude-code-complete-setup.git
    cd claude-code-complete-setup
    ```
 
